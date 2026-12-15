@@ -156,6 +156,8 @@
     "$mol_charset_encode",
     "$mol_charset_buffer",
     "$mol_file_transaction",
+    "$node_modules_mol",
+    "$node_modules",
     "$mol_search",
     "$mol_pop",
     "$mol_follower",
