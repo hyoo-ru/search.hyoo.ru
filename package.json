@@ -1,6 +1,6 @@
 {
   "name": "hyoo_search_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221163447",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$hyoo_search_app",
     "$hyoo_search",
@@ -270,9 +274,5 @@
     "$mol_import",
     "$mol_offline_install",
     "$mol_offline"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
