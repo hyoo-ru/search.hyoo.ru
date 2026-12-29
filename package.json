@@ -1,6 +1,6 @@
 {
   "name": "hyoo_search_app",
-  "version": "0.0.20261228172830",
+  "version": "0.0.20261229153528",
   "exports": {
     "node": {
       "import": "./node.mjs",
